@@ -17,9 +17,9 @@ else
 fi
 
 # UPDATE THIS VERSION NUMBER WHEN YOU RELEASE NEW VERSIONS
-CURRENT_VERSION="11965"
+CURRENT_VERSION="11966"
 
-PACKAGE_NAME="enigma2-plugin-softcams-oscam-emu-levi45_${CURRENT_VERSION}-803_all.${PACKAGE_EXT}"
+PACKAGE_NAME="enigma2-plugin-softcams-oscam-emu-pcsc-levi45_${CURRENT_VERSION}-803_all.${PACKAGE_EXT}"
 
 echo "Detected OS: $OSTYPE"
 echo "Downloading version $CURRENT_VERSION..."
